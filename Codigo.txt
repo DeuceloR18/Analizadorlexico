@@ -1,0 +1,7 @@
+// comentario
+int suma = 10 + 20;
+
+/* comentario en bloque */
+while (suma >= 30) {
+    suma = suma - 1;
+}
